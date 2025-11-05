@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv
+venv/
+.env
+backend/venv/
+
+# Django
+*.log
+staticfiles/
+media/
+*.sqlite3
+
+# Migrations (keep migrations tracked; exclude local generated caches)
+# (we recommend committing migrations; do not ignore migrations folders)
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# node
+node_modules/
+# Google service account (keep secret)
+service-account.json
+backend/service-account.json

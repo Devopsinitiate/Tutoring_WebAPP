@@ -1,0 +1,45 @@
+# Django Core
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+django-environ
+
+# Database
+psycopg2-binary
+
+# Google APIs
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+
+# Payment Processing
+stripe
+
+# Task Queue
+celery
+redis
+django-celery-beat
+
+# Authentication & Security
+django-otp
+qrcode
+
+# Utilities
+python-dateutil
+pytz
+Pillow
+
+# Development
+django-debug-toolbar
+ipython
+
+# Testing
+pytest
+pytest-django
+factory-boy
+
+# Production
+gunicorn
+whitenoise
